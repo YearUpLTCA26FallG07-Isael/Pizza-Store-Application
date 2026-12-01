@@ -6,4 +6,5 @@ public abstract class Food {
     private double price;
 
     public abstract double getPrice();
+    public abstract String toString();
 }
