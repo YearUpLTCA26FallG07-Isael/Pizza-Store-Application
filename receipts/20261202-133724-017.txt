@@ -1,0 +1,17 @@
+========== PIZZA RESTAURANT ==========
+Date: 12/02/2026 01:37:24 PM
+======================================
+
+Pizza: 8 Inch - $8.50
+Crust: Original Crust
+Pepperoni - $1.00
+Mozzarella - $0.75
+Tomato Sauce - Included
+Stuffed Crust: No
+Pizza Total: $10.25
+
+Small Coca-Cola - $2.00
+Garlic Knots: 2 x $1.50 = $3.00
+======================================
+Total: $15.25
+Thank you for your order!

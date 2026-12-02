@@ -80,11 +80,10 @@ public class Order {
 
     public static void displayOrder() {
 
-        Console.displayMessage("========== ORDER DETAILS ==========\n");
+        Console.displayMessage("========== ORDER DETAILS ==========");
 
         for (Food food : items) {
-            Console.displayMessage(food.toString());
-            Console.displayMessage(String.format("Price: $%.2f\n", food.getPrice()));
+            Console.displayMessage(food.getReceiptDetails());
         }
 
         Console.displayMessage("==================================");

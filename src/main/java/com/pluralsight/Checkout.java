@@ -51,8 +51,8 @@ public class Checkout {
 
         LocalDateTime now = LocalDateTime.now();
 
-        DateTimeFormatter formatter =
-                DateTimeFormatter.ofPattern("yyyyMMdd-HHmmss-SSS");
+        DateTimeFormatter formatter = DateTimeFormatter.ofPattern("yyyyMMdd-HHmmss-SSS");
+        DateTimeFormatter receiptFormatter = DateTimeFormatter.ofPattern("MM/dd/yyyy hh:mm:ss a");
 
         String fileName = "receipts/" + now.format(formatter) + ".txt";
 
@@ -62,7 +62,7 @@ public class Checkout {
         try (BufferedWriter writer = new BufferedWriter(new FileWriter(fileName))) {
 
             writer.write("========== PIZZA RESTAURANT ==========\n");
-            writer.write("Date: " + now + "\n");
+            writer.write("Date: " + now.format(receiptFormatter) + "\n");
             writer.write("======================================\n\n");
 
             for (Food food : Order.getItems()) {

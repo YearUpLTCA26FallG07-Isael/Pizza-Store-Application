@@ -1,0 +1,20 @@
+========== PIZZA RESTAURANT ==========
+Date: 12/02/2026 12:35:04 PM
+======================================
+
+Pizza: 12 Inch
+Crust: Thick Crust
+Meats: Pepperoni, Sausage, Bacon
+Cheeses: Mozzarella, Cheddar, Parmesan, Provolone
+Toppings: None
+Sauces: Tomato Sauce
+Stuffed Crust: Yes
+Price: $24.00
+
+Drink: Coca-Cola
+Size: Medium
+Price: $2.50
+
+======================================
+Total: $26.50
+Thank you for your order!

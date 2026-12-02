@@ -20,18 +20,14 @@ public class GarlicKnots extends Food {
         Console.displayMessage("Garlic knots selected: " + quantity + "\n");
     }
 
-    @Override
     public double getPrice() {
         return quantity * 1.50;
     }
-    @Override
     public String toString() {
         return "Garlic Knots: " + quantity;
     }
-    @Override
     public String getReceiptDetails() {
-
-        return "Garlic Knots: " + quantity + "\n" +
-                String.format("Price: $%.2f\n", getPrice());
+        return String.format("Garlic Knots: %d x $1.50 = $%.2f",
+                quantity, getPrice());
     }
 }

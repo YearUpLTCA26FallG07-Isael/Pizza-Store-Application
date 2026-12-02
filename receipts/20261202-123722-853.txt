@@ -1,0 +1,18 @@
+========== PIZZA RESTAURANT ==========
+Date: 12/02/2026 12:37:22 PM
+======================================
+
+Pizza: 8 Inch - $8.50
+Crust: Thin Crust
+Pepperoni - $1.00
+Sausage - $1.00
+Bacon - $1.00
+Extra Pepperoni - $0.50
+Mozzarella - $0.75
+Tomato Sauce - Included
+Stuffed Crust: Yes
+Pizza Total: $12.75
+
+======================================
+Total: $12.75
+Thank you for your order!

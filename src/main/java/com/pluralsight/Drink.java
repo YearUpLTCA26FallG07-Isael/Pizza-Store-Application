@@ -75,7 +75,6 @@ public class Drink extends Food {
         Console.displayMessage("Selected flavor: " + flavor + "\n");
     }
 
-    @Override
     public double getPrice() {
 
         double price = 0;
@@ -96,16 +95,13 @@ public class Drink extends Food {
 
         return price;
     }
-    @Override
     public String toString() {
         return "Drink: " + flavor + "\n" +
                 "Size: " + size;
     }
-    @Override
     public String getReceiptDetails() {
 
-        return "Drink: " + flavor + "\n" +
-                "Size: " + size + "\n" +
-                String.format("Price: $%.2f\n", getPrice());
+        return String.format("%s %s - $%.2f",
+                size, flavor, getPrice());
     }
 }

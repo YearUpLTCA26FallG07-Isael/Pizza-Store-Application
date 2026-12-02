@@ -348,14 +348,77 @@ public class Pizza extends Food {
     }
     @Override
     public String getReceiptDetails() {
-        return "Pizza: " + size + "\n" +
-                "Crust: " + crust + "\n" +
-                "Meats: " + (meats.isEmpty() ? "None" : String.join(", ", meats)) + "\n" +
-                "Cheeses: " + (cheeses.isEmpty() ? "None" : String.join(", ", cheeses)) + "\n" +
-                "Toppings: " + (otherToppings.isEmpty() ? "None" : String.join(", ", otherToppings)) + "\n" +
-                "Sauces: " + (sauces.isEmpty() ? "None" : String.join(", ", sauces)) + "\n" +
-                "Stuffed Crust: " + (stuffedCrust ? "Yes" : "No") + "\n" +
-                String.format("Price: $%.2f\n", getPrice());
+
+        double basePrice = 0;
+        double meatPrice = 0;
+        double extraMeatPrice = 0;
+        double cheesePrice = 0;
+        double extraCheesePrice = 0;
+
+        switch (size) {
+            case "8 Inch":
+                basePrice = 8.50;
+                meatPrice = 1.00;
+                extraMeatPrice = 0.50;
+                cheesePrice = 0.75;
+                extraCheesePrice = 0.30;
+                break;
+
+            case "12 Inch":
+                basePrice = 12.00;
+                meatPrice = 2.00;
+                extraMeatPrice = 1.00;
+                cheesePrice = 1.50;
+                extraCheesePrice = 0.60;
+                break;
+
+            case "16 Inch":
+                basePrice = 16.50;
+                meatPrice = 3.00;
+                extraMeatPrice = 1.50;
+                cheesePrice = 2.25;
+                extraCheesePrice = 0.90;
+                break;
+        }
+
+        String receipt = String.format("Pizza: %s - $%.2f\n", size, basePrice);
+
+        receipt += "Crust: " + crust + "\n";
+
+        ArrayList<String> selectedMeats = new ArrayList<>();
+
+        for (String meat : meats) {
+            if (selectedMeats.contains(meat)) {
+                receipt += String.format("Extra %s - $%.2f\n", meat, extraMeatPrice);
+            } else {
+                receipt += String.format("%s - $%.2f\n", meat, meatPrice);
+                selectedMeats.add(meat);
+            }
+        }
+
+        ArrayList<String> selectedCheeses = new ArrayList<>();
+
+        for (String cheese : cheeses) {
+            if (selectedCheeses.contains(cheese)) {
+                receipt += String.format("Extra %s - $%.2f\n", cheese, extraCheesePrice);
+            } else {
+                receipt += String.format("%s - $%.2f\n", cheese, cheesePrice);
+                selectedCheeses.add(cheese);
+            }
+        }
+
+        for (String topping : otherToppings) {
+            receipt += topping + " - Included\n";
+        }
+
+        for (String sauce : sauces) {
+            receipt += sauce + " - Included\n";
+        }
+
+        receipt += "Stuffed Crust: " + (stuffedCrust ? "Yes" : "No");
+
+
+        return receipt;
     }
 }
 

@@ -1,0 +1,11 @@
+========== PIZZA RESTAURANT ==========
+Date: 12/02/2026 12:33:44 PM
+======================================
+
+Drink: Fanta
+Size: Medium
+Price: $2.50
+
+======================================
+Total: $2.50
+Thank you for your order!
