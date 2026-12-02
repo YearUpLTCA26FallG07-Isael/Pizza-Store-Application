@@ -66,9 +66,8 @@ public class Checkout {
             writer.write("======================================\n\n");
 
             for (Food food : Order.getItems()) {
-
-                writer.write(food.toString() + "\n");
-                writer.write(String.format("Price: $%.2f\n\n", food.getPrice()));
+                writer.write(food.getReceiptDetails());
+                writer.newLine();
             }
 
             writer.write("======================================\n");

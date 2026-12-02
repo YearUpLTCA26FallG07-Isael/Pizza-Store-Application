@@ -346,5 +346,16 @@ public class Pizza extends Food {
                 "Sauces: " + (sauces.isEmpty() ? "None" : String.join(", ", sauces)) + "\n" +
                 "Stuffed Crust: " + (stuffedCrust ? "Yes" : "No");
     }
+    @Override
+    public String getReceiptDetails() {
+        return "Pizza: " + size + "\n" +
+                "Crust: " + crust + "\n" +
+                "Meats: " + (meats.isEmpty() ? "None" : String.join(", ", meats)) + "\n" +
+                "Cheeses: " + (cheeses.isEmpty() ? "None" : String.join(", ", cheeses)) + "\n" +
+                "Toppings: " + (otherToppings.isEmpty() ? "None" : String.join(", ", otherToppings)) + "\n" +
+                "Sauces: " + (sauces.isEmpty() ? "None" : String.join(", ", sauces)) + "\n" +
+                "Stuffed Crust: " + (stuffedCrust ? "Yes" : "No") + "\n" +
+                String.format("Price: $%.2f\n", getPrice());
+    }
 }
 

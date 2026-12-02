@@ -101,4 +101,11 @@ public class Drink extends Food {
         return "Drink: " + flavor + "\n" +
                 "Size: " + size;
     }
+    @Override
+    public String getReceiptDetails() {
+
+        return "Drink: " + flavor + "\n" +
+                "Size: " + size + "\n" +
+                String.format("Price: $%.2f\n", getPrice());
+    }
 }

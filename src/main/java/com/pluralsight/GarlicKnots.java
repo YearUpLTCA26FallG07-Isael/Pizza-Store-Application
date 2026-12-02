@@ -28,4 +28,10 @@ public class GarlicKnots extends Food {
     public String toString() {
         return "Garlic Knots: " + quantity;
     }
+    @Override
+    public String getReceiptDetails() {
+
+        return "Garlic Knots: " + quantity + "\n" +
+                String.format("Price: $%.2f\n", getPrice());
+    }
 }

@@ -1,0 +1,16 @@
+========== PIZZA RESTAURANT ==========
+Date: 2026-12-02T12:30:28.247615300
+======================================
+
+Pizza: 8 Inch
+Crust: Original Crust
+Meats: Pepperoni
+Cheeses: Mozzarella
+Toppings: None
+Sauces: Tomato Sauce
+Stuffed Crust: No
+Price: $10.25
+
+======================================
+Total: $10.25
+Thank you for your order!
