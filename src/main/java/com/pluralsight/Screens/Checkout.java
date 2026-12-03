@@ -65,7 +65,7 @@ public class Checkout {
 
             writer.write("========== PIZZA RESTAURANT ==========\n");
             writer.write("Date: " + now.format(receiptFormatter) + "\n");
-            writer.write("======================================\n\n");
+            writer.write("======================================\n");
 
             for (Food food : Order.getItems()) {
                 writer.write(food.getReceiptDetails());

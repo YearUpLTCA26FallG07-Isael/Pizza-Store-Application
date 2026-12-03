@@ -1,5 +1,6 @@
 package com.pluralsight.Food;
 import com.pluralsight.Util.Console;
+import com.pluralsight.Toppings.*;
 import java.util.ArrayList;
 
 public class Pizza extends Food {
@@ -8,10 +9,7 @@ public class Pizza extends Food {
     private String size;
     private boolean stuffedCrust = false;
 
-    private ArrayList<String> meats = new ArrayList<>();
-    private ArrayList<String> cheeses = new ArrayList<>();
-    private ArrayList<String> otherToppings = new ArrayList<>();
-    private ArrayList<String> sauces = new ArrayList<>();
+    private ArrayList<Topping> toppings = new ArrayList<>();
 
     public void selectCrust() {
 
@@ -87,27 +85,36 @@ public class Pizza extends Food {
 
             switch (choice) {
                 case 1:
-                    meats.add("Pepperoni");
+                    toppings.add(new Meat("Pepperoni", isExtra("Pepperoni")));
+                    Console.displayMessage("Pepperoni was added.\n");
                     break;
 
                 case 2:
-                    meats.add("Sausage");
+                    toppings.add(new Meat("Sausage", isExtra("Sausage")));
+                    Console.displayMessage("Sausage was added.\n");
                     break;
 
                 case 3:
-                    meats.add("Bacon");
+                    toppings.add(new Meat("Bacon", isExtra("Bacon")));
+                    Console.displayMessage("Bacon was added.\n");
                     break;
 
                 case 4:
-                    meats.add("Chicken");
+                    toppings.add(new Meat("Chicken", isExtra("Chicken")));
+                    Console.displayMessage("Chicken was added.\n");
                     break;
 
                 case 5:
-                    meats.add("Ham");
+                    toppings.add(new Meat("Ham", isExtra("Ham")));
+                    Console.displayMessage("Ham was added.\n");
+                    break;
+
+                case 6:
+                    toppings.add(new Meat("Meatball", isExtra("Meatball")));
+                    Console.displayMessage("Meatball was added.\n");
                     break;
 
                 case 0:
-                    Console.displayMessage("Selected meats: " + meats + "\n");
                     break;
 
                 default:
@@ -128,27 +135,31 @@ public class Pizza extends Food {
 
             switch (choice) {
                 case 1:
-                    cheeses.add("Mozzarella");
+                    toppings.add(new Cheese("Mozzarella", isExtra("Mozzarella")));
+                    Console.displayMessage("Mozzarella was added.\n");
                     break;
 
                 case 2:
-                    cheeses.add("Cheddar");
+                    toppings.add(new Cheese("Parmesan", isExtra("Parmesan")));
+                    Console.displayMessage("Parmesan was added.\n");
                     break;
 
                 case 3:
-                    cheeses.add("Parmesan");
+                    toppings.add(new Cheese("Ricotta", isExtra("Ricotta")));
+                    Console.displayMessage("Ricotta was added.\n");
                     break;
 
                 case 4:
-                    cheeses.add("Provolone");
+                    toppings.add(new Cheese("Goat Cheese", isExtra("Goat Cheese")));
+                    Console.displayMessage("Goat Cheese was added.\n");
                     break;
 
                 case 5:
-                    cheeses.add("Ricotta");
+                    toppings.add(new Cheese("Feta", isExtra("Feta")));
+                    Console.displayMessage("Feta was added.\n");
                     break;
 
                 case 0:
-                    Console.displayMessage("Selected cheeses: " + cheeses + "\n");
                     break;
 
                 default:
@@ -169,35 +180,51 @@ public class Pizza extends Food {
 
             switch (choice) {
                 case 1:
-                    otherToppings.add("Mushrooms");
+                    toppings.add(new RegularTopping("Onions", isExtra("Onions")));
+                    Console.displayMessage("Onions were added.\n");
                     break;
 
                 case 2:
-                    otherToppings.add("Onions");
+                    toppings.add(new RegularTopping("Mushrooms", isExtra("Mushrooms")));
+                    Console.displayMessage("Mushrooms were added.\n");
                     break;
 
                 case 3:
-                    otherToppings.add("Green Peppers");
+                    toppings.add(new RegularTopping("Bell Peppers", isExtra("Bell Peppers")));
+                    Console.displayMessage("Bell Peppers were added.\n");
                     break;
 
                 case 4:
-                    otherToppings.add("Black Olives");
+                    toppings.add(new RegularTopping("Olives", isExtra("Olives")));
+                    Console.displayMessage("Olives were added.\n");
                     break;
 
                 case 5:
-                    otherToppings.add("Pineapple");
+                    toppings.add(new RegularTopping("Tomatoes", isExtra("Tomatoes")));
+                    Console.displayMessage("Tomatoes were added.\n");
                     break;
 
                 case 6:
-                    otherToppings.add("Spinach");
+                    toppings.add(new RegularTopping("Spinach", isExtra("Spinach")));
+                    Console.displayMessage("Spinach was added.\n");
                     break;
 
                 case 7:
-                    otherToppings.add("Jalapenos");
+                    toppings.add(new RegularTopping("Basil", isExtra("Basil")));
+                    Console.displayMessage("Basil was added.\n");
+                    break;
+
+                case 8:
+                    toppings.add(new RegularTopping("Pineapple", isExtra("Pineapple")));
+                    Console.displayMessage("Pineapple was added.\n");
+                    break;
+
+                case 9:
+                    toppings.add(new RegularTopping("Anchovies", isExtra("Anchovies")));
+                    Console.displayMessage("Anchovies were added.\n");
                     break;
 
                 case 0:
-                    Console.displayMessage("Selected toppings: " + otherToppings + "\n");
                     break;
 
                 default:
@@ -218,31 +245,36 @@ public class Pizza extends Food {
 
             switch (choice) {
                 case 1:
-                    sauces.add("Tomato Sauce");
+                    toppings.add(new Sauce("Marinara", isExtra("Marinara")));
+                    Console.displayMessage("Marinara was added.\n");
                     break;
 
                 case 2:
-                    sauces.add("BBQ Sauce");
+                    toppings.add(new Sauce("Alfredo", isExtra("Alfredo")));
+                    Console.displayMessage("Alfredo was added.\n");
                     break;
 
                 case 3:
-                    sauces.add("Alfredo Sauce");
+                    toppings.add(new Sauce("Pesto", isExtra("Pesto")));
+                    Console.displayMessage("Pesto was added.\n");
                     break;
 
                 case 4:
-                    sauces.add("Buffalo Sauce");
+                    toppings.add(new Sauce("BBQ", isExtra("BBQ")));
+                    Console.displayMessage("BBQ was added.\n");
                     break;
 
                 case 5:
-                    sauces.add("Garlic Sauce");
+                    toppings.add(new Sauce("Buffalo", isExtra("Buffalo")));
+                    Console.displayMessage("Buffalo was added.\n");
                     break;
 
                 case 6:
-                    sauces.add("Pesto Sauce");
+                    toppings.add(new Sauce("Olive Oil", isExtra("Olive Oil")));
+                    Console.displayMessage("Olive Oil was added.\n");
                     break;
 
                 case 0:
-                    Console.displayMessage("Selected sauces: " + sauces + "\n");
                     break;
 
                 default:
@@ -277,148 +309,106 @@ public class Pizza extends Food {
             }
         }
     }
-    @Override
     public double getPrice() {
 
         double price = 0;
-        double meatPrice = 0;
-        double extraMeatPrice = 0;
-        double cheesePrice = 0;
-        double extraCheesePrice = 0;
 
         switch (size) {
             case "8 Inch":
                 price = 8.50;
-                meatPrice = 1.00;
-                extraMeatPrice = 0.50;
-                cheesePrice = 0.75;
-                extraCheesePrice = 0.30;
                 break;
 
             case "12 Inch":
                 price = 12.00;
-                meatPrice = 2.00;
-                extraMeatPrice = 1.00;
-                cheesePrice = 1.50;
-                extraCheesePrice = 0.60;
                 break;
 
             case "16 Inch":
                 price = 16.50;
-                meatPrice = 3.00;
-                extraMeatPrice = 1.50;
-                cheesePrice = 2.25;
-                extraCheesePrice = 0.90;
                 break;
         }
 
-        ArrayList<String> selectedMeats = new ArrayList<>();
-
-        for (String meat : meats) {
-            if (selectedMeats.contains(meat)) {
-                price += extraMeatPrice;
-            } else {
-                price += meatPrice;
-                selectedMeats.add(meat);
-            }
-        }
-
-        ArrayList<String> selectedCheeses = new ArrayList<>();
-
-        for (String cheese : cheeses) {
-            if (selectedCheeses.contains(cheese)) {
-                price += extraCheesePrice;
-            } else {
-                price += cheesePrice;
-                selectedCheeses.add(cheese);
-            }
+        for (Topping topping : toppings) {
+            price += topping.getPrice(size);
         }
 
         return price;
     }
-    @Override
     public String toString() {
-        return "Pizza: " + size + "\n" +
-                "Crust: " + crust + "\n" +
-                "Meats: " + (meats.isEmpty() ? "None" : String.join(", ", meats)) + "\n" +
-                "Cheeses: " + (cheeses.isEmpty() ? "None" : String.join(", ", cheeses)) + "\n" +
-                "Toppings: " + (otherToppings.isEmpty() ? "None" : String.join(", ", otherToppings)) + "\n" +
-                "Sauces: " + (sauces.isEmpty() ? "None" : String.join(", ", sauces)) + "\n" +
-                "Stuffed Crust: " + (stuffedCrust ? "Yes" : "No");
+
+        String details = "Pizza: " + size + "\n";
+        details += "Crust: " + crust + "\n";
+
+        details += "Toppings:\n";
+
+        if (toppings.isEmpty()) {
+            details += "  None\n";
+        }
+
+        for (Topping topping : toppings) {
+
+            if (topping.isExtra()) {
+                details += "  Extra " + topping.getName() + "\n";
+            } else {
+                details += "  " + topping.getName() + "\n";
+            }
+        }
+
+        details += "Stuffed Crust: " + (stuffedCrust ? "Yes" : "No");
+
+        return details;
     }
-    @Override
     public String getReceiptDetails() {
 
         double basePrice = 0;
-        double meatPrice = 0;
-        double extraMeatPrice = 0;
-        double cheesePrice = 0;
-        double extraCheesePrice = 0;
 
         switch (size) {
             case "8 Inch":
                 basePrice = 8.50;
-                meatPrice = 1.00;
-                extraMeatPrice = 0.50;
-                cheesePrice = 0.75;
-                extraCheesePrice = 0.30;
                 break;
 
             case "12 Inch":
                 basePrice = 12.00;
-                meatPrice = 2.00;
-                extraMeatPrice = 1.00;
-                cheesePrice = 1.50;
-                extraCheesePrice = 0.60;
                 break;
 
             case "16 Inch":
                 basePrice = 16.50;
-                meatPrice = 3.00;
-                extraMeatPrice = 1.50;
-                cheesePrice = 2.25;
-                extraCheesePrice = 0.90;
                 break;
         }
 
-        String receipt = String.format("Pizza: %s - $%.2f\n", size, basePrice);
+        String receipt = Console.formatReceiptItem(size + " Pizza", basePrice) + "\n";
 
-        receipt += "Crust: " + crust + "\n";
+        receipt += "  Crust: " + crust + "\n";
 
-        ArrayList<String> selectedMeats = new ArrayList<>();
+        if (toppings.isEmpty()) {
+            receipt += "  Toppings: None\n";
+        }
 
-        for (String meat : meats) {
-            if (selectedMeats.contains(meat)) {
-                receipt += String.format("Extra %s - $%.2f\n", meat, extraMeatPrice);
-            } else {
-                receipt += String.format("%s - $%.2f\n", meat, meatPrice);
-                selectedMeats.add(meat);
+        for (Topping topping : toppings) {
+
+            String name = topping.getName();
+
+            if (topping.isExtra()) {
+                name = "Extra " + name;
             }
+
+            receipt += Console.formatReceiptItem(
+                    "  " + name, topping.getPrice(size)) + "\n";
         }
 
-        ArrayList<String> selectedCheeses = new ArrayList<>();
-
-        for (String cheese : cheeses) {
-            if (selectedCheeses.contains(cheese)) {
-                receipt += String.format("Extra %s - $%.2f\n", cheese, extraCheesePrice);
-            } else {
-                receipt += String.format("%s - $%.2f\n", cheese, cheesePrice);
-                selectedCheeses.add(cheese);
-            }
-        }
-
-        for (String topping : otherToppings) {
-            receipt += topping + " - Included\n";
-        }
-
-        for (String sauce : sauces) {
-            receipt += sauce + " - Included\n";
-        }
-
-        receipt += "Stuffed Crust: " + (stuffedCrust ? "Yes" : "No");
-
+        receipt += "  Stuffed Crust: " + (stuffedCrust ? "Yes" : "No");
 
         return receipt;
     }
+    public boolean isExtra(String name) {
+
+        for (Topping topping : toppings) {
+            if (topping.getName().equalsIgnoreCase(name)) {
+                return true;
+            }
+        }
+
+        return false;
+    }
+
 }
 

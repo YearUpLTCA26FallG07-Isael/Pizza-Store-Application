@@ -206,5 +206,9 @@ public class Console {
         System.out.println("[1] Confirm Order");
         System.out.println("[0] Cancel Order");
     }
+    public static String formatReceiptItem(String item, double price) {
+        return String.format("%-30s %8s", item,
+                String.format("$%.2f", price));
+    }
 
 }
