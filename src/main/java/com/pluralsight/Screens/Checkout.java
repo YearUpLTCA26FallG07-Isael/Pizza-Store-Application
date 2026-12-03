@@ -1,4 +1,6 @@
-package com.pluralsight;
+package com.pluralsight.Screens;
+import com.pluralsight.Food.Food;
+import com.pluralsight.Util.Console;
 import java.io.File;
 import java.io.FileWriter;
 import java.io.BufferedWriter;

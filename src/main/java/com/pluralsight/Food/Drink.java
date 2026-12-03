@@ -1,4 +1,5 @@
-package com.pluralsight;
+package com.pluralsight.Food;
+import com.pluralsight.Util.Console;
 
 public class Drink extends Food {
 
