@@ -11,7 +11,7 @@ public class Pizza extends Food {
 
     private ArrayList<Topping> toppings = new ArrayList<>();
 
-    public void selectCrust() {
+    public boolean selectCrust() {
 
         while (crust == null) {
 
@@ -20,6 +20,9 @@ public class Pizza extends Food {
             int choice = Console.promptForInt("Select your crust: ");
 
             switch (choice) {
+                case 0:
+                    Console.displayMessage("Pizza was canceled.\n");
+                    return false;
                 case 1:
                     crust = "Original Crust";
                     break;
@@ -42,6 +45,8 @@ public class Pizza extends Food {
         }
 
         Console.displayMessage("Selected crust: " + crust + "\n");
+
+        return true;
     }
 
     public void selectSize() {
@@ -309,6 +314,7 @@ public class Pizza extends Food {
             }
         }
     }
+
     public double getPrice() {
 
         double price = 0;
@@ -333,6 +339,7 @@ public class Pizza extends Food {
 
         return price;
     }
+
     public String toString() {
 
         String details = "Pizza: " + size + "\n";
@@ -357,6 +364,7 @@ public class Pizza extends Food {
 
         return details;
     }
+
     public String getReceiptDetails() {
 
         double basePrice = 0;
@@ -399,6 +407,7 @@ public class Pizza extends Food {
 
         return receipt;
     }
+
     public boolean isExtra(String name) {
 
         for (Topping topping : toppings) {
@@ -409,6 +418,5 @@ public class Pizza extends Food {
 
         return false;
     }
-
 }
 

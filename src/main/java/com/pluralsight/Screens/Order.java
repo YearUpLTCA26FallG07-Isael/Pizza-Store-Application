@@ -4,6 +4,7 @@ import com.pluralsight.Food.Food;
 import com.pluralsight.Food.GarlicKnots;
 import com.pluralsight.Food.Pizza;
 import com.pluralsight.Util.Console;
+import com.pluralsight.Food.Pasta;
 
 import java.util.ArrayList;
 
@@ -35,9 +36,18 @@ public class Order {
                     break;
 
                 case 4:
-                    checkout();
-                    choice = 0;
+                    addPasta();
                     break;
+
+                case 5:
+                    if (items.isEmpty()) {
+                        Console.displayMessage("No order created.\n");
+                    } else {
+                        checkout();
+                        choice = 0;
+                    }
+                    break;1
+
 
                 case 0:
                     cancelOrder();
@@ -53,8 +63,11 @@ public class Order {
     public static void addPizza() {
         Pizza pizza = new Pizza();
 
-        pizza.selectCrust();
+        if (!pizza.selectCrust()) {
+            return;
+        }
         pizza.selectSize();
+        pizza.selectCrust();
         pizza.selectMeats();
         pizza.selectCheeses();
         pizza.selectOtherToppings();
@@ -68,6 +81,10 @@ public class Order {
 
         Drink drink = new Drink();
 
+        if (!drink.selectSize()) {
+            return;
+        }
+
         drink.selectSize();
         drink.selectFlavor();
 
@@ -78,9 +95,26 @@ public class Order {
 
         GarlicKnots garlicKnots = new GarlicKnots();
 
-        garlicKnots.selectQuantity();
+        if (!garlicKnots.selectQuantity()) {
+            return;
+        }
 
         items.add(garlicKnots);
+    }
+
+    public static void addPasta() {
+
+        Pasta pasta = new Pasta();
+
+        if (!pasta.selectSize()) {
+            return;
+        }
+
+        pasta.selectFlavor();
+
+        items.add(pasta);
+
+        Console.displayMessage("Pasta was added to your order.\n");
     }
 
     public static void displayOrder() {

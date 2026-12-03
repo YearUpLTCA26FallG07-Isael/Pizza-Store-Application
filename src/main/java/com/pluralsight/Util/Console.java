@@ -21,11 +21,6 @@ public class Console {
         }
     }
 
-    public static void pressEnterToContinue() {
-        System.out.print("Press Enter to continue...");
-        scanner.nextLine();
-    }
-
     public static void displayMenu() {
         System.out.println("============================");
         System.out.println("      PIZZA RESTAURANT");
@@ -45,7 +40,8 @@ public class Console {
         System.out.println("[1] Add Pizza");
         System.out.println("[2] Add Drink");
         System.out.println("[3] Add Garlic Knots");
-        System.out.println("[4] Checkout");
+        System.out.println("[4] Add Pasta");
+        System.out.println("[5] Checkout");
         System.out.println("[0] Cancel Order");
     }
 
@@ -53,7 +49,8 @@ public class Console {
         System.out.println("============================");
         System.out.println("       SELECT CRUST");
         System.out.println("============================");
-        System.out.println("[1] Original Crust");
+        System.out.println("[0] Cancel");
+        System.out.println("[1] Regular Crust");
         System.out.println("[2] Thin Crust");
         System.out.println("[3] Thick Crust");
         System.out.println("[4] Gluten-Free Crust");
@@ -175,6 +172,7 @@ public class Console {
         System.out.println("============================");
         System.out.println("     SELECT DRINK SIZE");
         System.out.println("============================");
+        System.out.println("[0] Cancel");
         System.out.println("[1] Small  - $2.00");
         System.out.println("[2] Medium - $2.50");
         System.out.println("[3] Large  - $3.00");
@@ -209,6 +207,26 @@ public class Console {
     public static String formatReceiptItem(String item, double price) {
         return String.format("%-30s %8s", item,
                 String.format("$%.2f", price));
+    }
+    public static void displayPastaSizeMenu() {
+        System.out.println("============================");
+        System.out.println("     SELECT PASTA SIZE");
+        System.out.println("============================");
+        System.out.println("[0] Cancel");
+        System.out.println("[1] Small  - $7.50");
+        System.out.println("[2] Medium - $10.50");
+        System.out.println("[3] Large  - $13.50");
+    }
+    public static void displayPastaFlavorMenu() {
+        System.out.println("============================");
+        System.out.println("    SELECT PASTA FLAVOR");
+        System.out.println("============================");
+        System.out.println("[1] Marinara");
+        System.out.println("[2] Alfredo");
+        System.out.println("[3] Pesto");
+        System.out.println("[4] Meat Sauce");
+        System.out.println("[5] Vodka Sauce");
+        System.out.println("[6] Garlic and Olive Oil");
     }
 
 }

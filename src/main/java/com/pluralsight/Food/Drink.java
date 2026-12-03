@@ -6,7 +6,7 @@ public class Drink extends Food {
     private String size;
     private String flavor;
 
-    public void selectSize() {
+    public boolean selectSize() {
 
         while (size == null) {
 
@@ -15,6 +15,10 @@ public class Drink extends Food {
             int choice = Console.promptForInt("Select your drink size: ");
 
             switch (choice) {
+                case 0:
+                    Console.displayMessage("Drink was canceled.\n");
+                    return false;
+
                 case 1:
                     size = "Small";
                     break;
@@ -33,6 +37,7 @@ public class Drink extends Food {
         }
 
         Console.displayMessage("Selected size: " + size + "\n");
+        return true;
     }
 
     public void selectFlavor() {

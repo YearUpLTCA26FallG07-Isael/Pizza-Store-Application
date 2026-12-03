@@ -1,0 +1,15 @@
+========== PIZZA RESTAURANT ==========
+Date: 12/03/2026 03:16:10 PM
+======================================
+Medium Alfredo Pasta             $10.50
+12 Inch Pizza                    $12.00
+  Crust: Original Crust
+  Sausage                         $2.00
+  Pepperoni                       $2.00
+  Mozzarella                      $1.50
+  Marinara                        $0.00
+  Stuffed Crust: Yes
+Small Marinara Pasta              $7.50
+======================================
+Total: $35.50
+Thank you for your order!
