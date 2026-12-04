@@ -1,4 +1,5 @@
 package com.pluralsight.Toppings;
+import java.util.ArrayList;
 
 public abstract class Topping {
 
@@ -16,6 +17,21 @@ public abstract class Topping {
 
     public boolean isExtra() {
         return extra;
+    }
+
+    public void setExtra(boolean extra) {
+        this.extra = extra;
+    }
+
+    public static boolean isExtra(ArrayList<Topping> toppings, String name) {
+
+        for (Topping topping : toppings) {
+            if (topping.getName().equalsIgnoreCase(name)) {
+                return true;
+            }
+        }
+
+        return false;
     }
 
     public abstract double getPrice(String size);

@@ -25,9 +25,9 @@ public class Console {
     }
 
     public static void displayMenu() {
-        System.out.println("============================");
-        System.out.println("      PIZZA RESTAURANT");
-        System.out.println("============================");
+        System.out.println("========================================");
+        System.out.println("           PIZZA RESTAURANT");
+        System.out.println("========================================");
         System.out.println("[1] New Order");
         System.out.println("[0] Exit");
     }
@@ -38,7 +38,6 @@ public class Console {
 
     public static void displayOrderMenu() {
         System.out.println("========================================");
-        System.out.println("           PIZZA RESTAURANT");
         System.out.println("               ORDER MENU");
         System.out.println("========================================");
         System.out.println("  [1] Add Pizza");
@@ -55,9 +54,9 @@ public class Console {
     }
 
     public static void displayCrustMenu() {
-        System.out.println("============================");
-        System.out.println("       SELECT CRUST");
-        System.out.println("============================");
+        System.out.println("========================================");
+        System.out.println("             SELECT CRUST");
+        System.out.println("========================================");
         System.out.println("[0] Cancel");
         System.out.println("[1] Regular Crust");
         System.out.println("[2] Thin Crust");
@@ -66,9 +65,9 @@ public class Console {
     }
 
     public static void displaySizeMenu() {
-        System.out.println("============================");
-        System.out.println("        SELECT SIZE");
-        System.out.println("============================");
+        System.out.println("========================================");
+        System.out.println("              SELECT SIZE");
+        System.out.println("========================================");
         System.out.println("[1] 8 Inch  - $8.50");
         System.out.println("[2] 12 Inch - $12.00");
         System.out.println("[3] 16 Inch - $16.50");
@@ -94,9 +93,9 @@ public class Console {
                 break;
         }
 
-        System.out.println("============================");
-        System.out.println("       SELECT MEATS");
-        System.out.println("============================");
+        System.out.println("========================================");
+        System.out.println("             SELECT MEATS");
+        System.out.println("========================================");
         System.out.printf("[1] Pepperoni - $%.2f%n", price);
         System.out.printf("[2] Sausage   - $%.2f%n", price);
         System.out.printf("[3] Bacon     - $%.2f%n", price);

@@ -1,0 +1,21 @@
+========== PIZZA RESTAURANT ==========
+Date: 12/03/2026 11:58:58 PM
+=======================================
+12 Inch Pizza                    $12.00
+  Crust: Original Crust
+  Pepperoni                       $2.00
+  Extra Pepperoni                 $1.00
+  Mozzarella                      $1.50
+  Onions                          $0.00
+  Mushrooms                       $0.00
+  Extra Mushrooms                 $0.00
+  Olives                          $0.00
+  Bell Peppers                    $0.00
+  Marinara                        $0.00
+  Stuffed Crust: Yes
+Small Dr Pepper                   $2.00
+Garlic Knots: 2 x $1.50           $3.00
+Medium Vodka Sauce Pasta         $10.50
+=======================================
+Total Price:                     $32.00
+Thank you for your order!

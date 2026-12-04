@@ -44,7 +44,7 @@ public class Pizza extends Food {
             }
         }
 
-        Console.displayMessage("Selected crust: " + crust + "\n");
+        Console.displayMessage("Selected crust: " + crust);
 
         return true;
     }
@@ -75,217 +75,23 @@ public class Pizza extends Food {
             }
         }
 
-        Console.displayMessage("Selected size: " + size + "\n");
+        Console.displayMessage("Selected size: " + size);
     }
 
     public void selectMeats() {
-
-        int choice = -1;
-
-        while (choice != 0) {
-
-            Console.displayMeatMenu(size);
-
-            choice = Console.promptForInt("Select your meat: ");
-
-            switch (choice) {
-                case 1:
-                    toppings.add(new Meat("Pepperoni", isExtra("Pepperoni")));
-                    Console.displayMessage("Pepperoni was added.\n");
-                    break;
-
-                case 2:
-                    toppings.add(new Meat("Sausage", isExtra("Sausage")));
-                    Console.displayMessage("Sausage was added.\n");
-                    break;
-
-                case 3:
-                    toppings.add(new Meat("Bacon", isExtra("Bacon")));
-                    Console.displayMessage("Bacon was added.\n");
-                    break;
-
-                case 4:
-                    toppings.add(new Meat("Chicken", isExtra("Chicken")));
-                    Console.displayMessage("Chicken was added.\n");
-                    break;
-
-                case 5:
-                    toppings.add(new Meat("Ham", isExtra("Ham")));
-                    Console.displayMessage("Ham was added.\n");
-                    break;
-
-                case 6:
-                    toppings.add(new Meat("Meatball", isExtra("Meatball")));
-                    Console.displayMessage("Meatball was added.\n");
-                    break;
-
-                case 0:
-                    break;
-
-                default:
-                    Console.displayMessage("Invalid option. Try again.\n");
-            }
-        }
+        Meat.selectMeats(toppings, size);
     }
 
     public void selectCheeses() {
-
-        int choice = -1;
-
-        while (choice != 0) {
-
-            Console.displayCheeseMenu(size);
-
-            choice = Console.promptForInt("Select your cheese: ");
-
-            switch (choice) {
-                case 1:
-                    toppings.add(new Cheese("Mozzarella", isExtra("Mozzarella")));
-                    Console.displayMessage("Mozzarella was added.\n");
-                    break;
-
-                case 2:
-                    toppings.add(new Cheese("Parmesan", isExtra("Parmesan")));
-                    Console.displayMessage("Parmesan was added.\n");
-                    break;
-
-                case 3:
-                    toppings.add(new Cheese("Ricotta", isExtra("Ricotta")));
-                    Console.displayMessage("Ricotta was added.\n");
-                    break;
-
-                case 4:
-                    toppings.add(new Cheese("Goat Cheese", isExtra("Goat Cheese")));
-                    Console.displayMessage("Goat Cheese was added.\n");
-                    break;
-
-                case 5:
-                    toppings.add(new Cheese("Feta", isExtra("Feta")));
-                    Console.displayMessage("Feta was added.\n");
-                    break;
-
-                case 0:
-                    break;
-
-                default:
-                    Console.displayMessage("Invalid option. Try again.\n");
-            }
-        }
+        Cheese.selectCheeses(toppings, size);
     }
 
     public void selectOtherToppings() {
-
-        int choice = -1;
-
-        while (choice != 0) {
-
-            Console.displayOtherToppingsMenu();
-
-            choice = Console.promptForInt("Select your topping: ");
-
-            switch (choice) {
-                case 1:
-                    toppings.add(new RegularTopping("Onions", isExtra("Onions")));
-                    Console.displayMessage("Onions were added.\n");
-                    break;
-
-                case 2:
-                    toppings.add(new RegularTopping("Mushrooms", isExtra("Mushrooms")));
-                    Console.displayMessage("Mushrooms were added.\n");
-                    break;
-
-                case 3:
-                    toppings.add(new RegularTopping("Bell Peppers", isExtra("Bell Peppers")));
-                    Console.displayMessage("Bell Peppers were added.\n");
-                    break;
-
-                case 4:
-                    toppings.add(new RegularTopping("Olives", isExtra("Olives")));
-                    Console.displayMessage("Olives were added.\n");
-                    break;
-
-                case 5:
-                    toppings.add(new RegularTopping("Tomatoes", isExtra("Tomatoes")));
-                    Console.displayMessage("Tomatoes were added.\n");
-                    break;
-
-                case 6:
-                    toppings.add(new RegularTopping("Spinach", isExtra("Spinach")));
-                    Console.displayMessage("Spinach was added.\n");
-                    break;
-
-                case 7:
-                    toppings.add(new RegularTopping("Basil", isExtra("Basil")));
-                    Console.displayMessage("Basil was added.\n");
-                    break;
-
-                case 8:
-                    toppings.add(new RegularTopping("Pineapple", isExtra("Pineapple")));
-                    Console.displayMessage("Pineapple was added.\n");
-                    break;
-
-                case 9:
-                    toppings.add(new RegularTopping("Anchovies", isExtra("Anchovies")));
-                    Console.displayMessage("Anchovies were added.\n");
-                    break;
-
-                case 0:
-                    break;
-
-                default:
-                    Console.displayMessage("Invalid option. Try again.\n");
-            }
-        }
+        RegularTopping.selectOtherToppings(toppings);
     }
 
     public void selectSauces() {
-
-        int choice = -1;
-
-        while (choice != 0) {
-
-            Console.displaySauceMenu();
-
-            choice = Console.promptForInt("Select your sauce: ");
-
-            switch (choice) {
-                case 1:
-                    toppings.add(new Sauce("Marinara", isExtra("Marinara")));
-                    Console.displayMessage("Marinara was added.\n");
-                    break;
-
-                case 2:
-                    toppings.add(new Sauce("Alfredo", isExtra("Alfredo")));
-                    Console.displayMessage("Alfredo was added.\n");
-                    break;
-
-                case 3:
-                    toppings.add(new Sauce("Pesto", isExtra("Pesto")));
-                    Console.displayMessage("Pesto was added.\n");
-                    break;
-
-                case 4:
-                    toppings.add(new Sauce("BBQ", isExtra("BBQ")));
-                    Console.displayMessage("BBQ was added.\n");
-                    break;
-
-                case 5:
-                    toppings.add(new Sauce("Buffalo", isExtra("Buffalo")));
-                    Console.displayMessage("Buffalo was added.\n");
-                    break;
-
-                case 6:
-                    toppings.add(new Sauce("Olive Oil", isExtra("Olive Oil")));
-                    Console.displayMessage("Olive Oil was added.\n");
-                    break;
-
-                case 0:
-                    break;
-
-                default:
-                    Console.displayMessage("Invalid option. Try again.\n");
-            }
-        }
+        Sauce.selectSauces(toppings);
     }
 
     public void selectStuffedCrust() {
@@ -406,17 +212,6 @@ public class Pizza extends Food {
         receipt += "  Stuffed Crust: " + (stuffedCrust ? "Yes" : "No");
 
         return receipt;
-    }
-
-    public boolean isExtra(String name) {
-
-        for (Topping topping : toppings) {
-            if (topping.getName().equalsIgnoreCase(name)) {
-                return true;
-            }
-        }
-
-        return false;
     }
 
     public void setSize(String size) {
