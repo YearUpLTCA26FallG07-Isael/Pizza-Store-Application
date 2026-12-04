@@ -1,6 +1,6 @@
 package com.pluralsight.Screens;
 import com.pluralsight.Util.Console;
-public class Home {
+public class Menu {
 
     public static void display() {
 

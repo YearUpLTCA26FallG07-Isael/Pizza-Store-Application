@@ -26,7 +26,7 @@ public class Console {
 
     public static void displayMenu() {
         System.out.println("========================================");
-        System.out.println("           PIZZA RESTAURANT");
+        System.out.println("           SLICES OF BROOKLYN");
         System.out.println("========================================");
         System.out.println("[1] New Order");
         System.out.println("[0] Exit");
