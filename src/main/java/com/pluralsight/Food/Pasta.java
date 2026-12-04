@@ -78,8 +78,6 @@ public class Pasta extends Food {
                     Console.displayMessage("Invalid option. Try again.\n");
             }
         }
-
-        Console.displayMessage(flavor + " pasta was added.\n");
     }
 
     public double getPrice() {

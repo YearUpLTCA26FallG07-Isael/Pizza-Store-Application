@@ -22,19 +22,19 @@ public class GarlicKnots extends Food {
                 Console.displayMessage("Invalid quantity. Try again.\n");
             }
         }
-
-        Console.displayMessage("Garlic knots selected: " + quantity + "\n");
         return true;
     }
 
     public double getPrice() {
         return quantity * 1.50;
     }
+
     public String toString() {
         return "Garlic Knots: " + quantity;
     }
+
     public String getReceiptDetails() {
-        return String.format("Garlic Knots: %d x $1.50 = $%.2f",
-                quantity, getPrice());
+        return Console.formatReceiptItem(
+                "Garlic Knots: " + quantity + " x $1.50", getPrice());
     }
 }

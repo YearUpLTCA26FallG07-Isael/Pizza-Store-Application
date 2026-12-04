@@ -1,4 +1,7 @@
 package com.pluralsight.Util;
+import com.pluralsight.Screens.Order;
+import com.pluralsight.Toppings.Topping;
+import java.util.ArrayList;
 
 import java.util.Scanner;
 
@@ -34,15 +37,21 @@ public class Console {
     }
 
     public static void displayOrderMenu() {
-        System.out.println("============================");
-        System.out.println("         ORDER MENU");
-        System.out.println("============================");
-        System.out.println("[1] Add Pizza");
-        System.out.println("[2] Add Drink");
-        System.out.println("[3] Add Garlic Knots");
-        System.out.println("[4] Add Pasta");
-        System.out.println("[5] Checkout");
-        System.out.println("[0] Cancel Order");
+        System.out.println("========================================");
+        System.out.println("           PIZZA RESTAURANT");
+        System.out.println("               ORDER MENU");
+        System.out.println("========================================");
+        System.out.println("  [1] Add Pizza");
+        System.out.println("  [2] Add Drink");
+        System.out.println("  [3] Add Garlic Knots");
+        System.out.println("  [4] Add Pasta");
+        System.out.println("----------------------------------------");
+        System.out.println("  [5] Checkout");
+        System.out.println("  [0] Cancel Order");
+        System.out.println("----------------------------------------");
+        System.out.println("  Items in order: " + Order.getItems().size());
+        System.out.printf("  Current total: $%.2f%n", Order.getTotal());
+        System.out.println("========================================");
     }
 
     public static void displayCrustMenu() {
@@ -53,7 +62,7 @@ public class Console {
         System.out.println("[1] Regular Crust");
         System.out.println("[2] Thin Crust");
         System.out.println("[3] Thick Crust");
-        System.out.println("[4] Gluten-Free Crust");
+        System.out.println("[4] cauliflower Crust");
     }
 
     public static void displaySizeMenu() {
@@ -168,6 +177,39 @@ public class Console {
         System.out.println("[0] No");
     }
 
+    public static void displayPizzaTypeMenu() {
+        System.out.println("========================================");
+        System.out.println("           SELECT PIZZA TYPE");
+        System.out.println("========================================");
+        System.out.println("[1] Build Your Own Pizza");
+        System.out.println("[2] Margherita");
+        System.out.println("[3] Veggie");
+        System.out.println("[0] Cancel");
+        System.out.println("========================================");
+    }
+
+    public static void displaySignaturePizzaMenu() {
+        System.out.println("========================================");
+        System.out.println("        CUSTOMIZE SIGNATURE PIZZA");
+        System.out.println("========================================");
+        System.out.println("[1] Add Toppings");
+        System.out.println("[2] Confirm Pizza");
+        System.out.println("[0] Cancel");
+        System.out.println("========================================");
+    }
+
+    public static void displayAddToppingsMenu() {
+        System.out.println("========================================");
+        System.out.println("             ADD TOPPINGS");
+        System.out.println("========================================");
+        System.out.println("[1] Add Meats");
+        System.out.println("[2] Add Cheeses");
+        System.out.println("[3] Add Regular Toppings");
+        System.out.println("[4] Add Sauces");
+        System.out.println("[0] Back");
+        System.out.println("========================================");
+    }
+
     public static void displayDrinkSizeMenu() {
         System.out.println("============================");
         System.out.println("     SELECT DRINK SIZE");
@@ -197,17 +239,6 @@ public class Console {
         System.out.println("Garlic Knots - $1.50 each");
     }
 
-    public static void displayCheckoutMenu() {
-        System.out.println("============================");
-        System.out.println("          CHECKOUT");
-        System.out.println("============================");
-        System.out.println("[1] Confirm Order");
-        System.out.println("[0] Cancel Order");
-    }
-    public static String formatReceiptItem(String item, double price) {
-        return String.format("%-30s %8s", item,
-                String.format("$%.2f", price));
-    }
     public static void displayPastaSizeMenu() {
         System.out.println("============================");
         System.out.println("     SELECT PASTA SIZE");
@@ -217,6 +248,7 @@ public class Console {
         System.out.println("[2] Medium - $10.50");
         System.out.println("[3] Large  - $13.50");
     }
+
     public static void displayPastaFlavorMenu() {
         System.out.println("============================");
         System.out.println("    SELECT PASTA FLAVOR");
@@ -228,5 +260,30 @@ public class Console {
         System.out.println("[5] Vodka Sauce");
         System.out.println("[6] Garlic and Olive Oil");
     }
+
+    public static void displayCheckoutMenu() {
+        System.out.println("=======================================");
+        System.out.println("               CHECKOUT");
+        System.out.println("=======================================");
+
+        Order.displayOrder();
+
+        System.out.println("=======================================");
+        System.out.println("[1] Confirm Order");
+        System.out.println("[0] Cancel Order");
+        System.out.println("---------------------------------------");
+    }
+
+    public static String formatReceiptItem(String item, double price) {
+        return String.format("%-30s %8s", item,
+                String.format("$%.2f", price));
+    }
+
+    public static void pressEnterToContinue() {
+        System.out.print("\nPress Enter to continue...");
+        scanner.nextLine();
+        System.out.println();
+    }
+
 
 }

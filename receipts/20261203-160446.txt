@@ -1,0 +1,8 @@
+========== PIZZA RESTAURANT ==========
+Date: 12/03/2026 04:04:46 PM
+=======================================
+Medium Coca-Cola                  $2.50
+Small Vodka Sauce Pasta           $7.50
+=======================================
+Total Price:                     $10.00
+Thank you for your order!

@@ -14,16 +14,8 @@ public abstract class Topping {
         return name;
     }
 
-    public void setName(String name) {
-        this.name = name;
-    }
-
     public boolean isExtra() {
         return extra;
-    }
-
-    public void setExtra(boolean extra) {
-        this.extra = extra;
     }
 
     public abstract double getPrice(String size);

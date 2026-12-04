@@ -1,0 +1,16 @@
+========== PIZZA RESTAURANT ==========
+Date: 12/03/2026 05:04:52 PM
+=======================================
+8 Inch Pizza                      $8.50
+  Crust: Thin Crust
+  Pepperoni                       $1.00
+  Parmesan                        $0.75
+  Onions                          $0.00
+  Mushrooms                       $0.00
+  Bell Peppers                    $0.00
+  Alfredo                         $0.00
+  Stuffed Crust: Yes
+Small Lemonade                    $2.00
+=======================================
+Total Price:                     $12.25
+Thank you for your order!

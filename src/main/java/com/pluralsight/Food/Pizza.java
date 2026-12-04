@@ -418,5 +418,54 @@ public class Pizza extends Food {
 
         return false;
     }
+
+    public void setSize(String size) {
+        this.size = size;
+    }
+
+    public void setCrust(String crust) {
+        this.crust = crust;
+    }
+
+    public void addToppings() {
+
+        int choice = -1;
+
+        while (choice != 0) {
+
+            Console.displayAddToppingsMenu();
+
+            choice = Console.promptForInt("Enter your choice: ");
+
+            switch (choice) {
+                case 1:
+                    selectMeats();
+                    break;
+
+                case 2:
+                    selectCheeses();
+                    break;
+
+                case 3:
+                    selectOtherToppings();
+                    break;
+
+                case 4:
+                    selectSauces();
+                    break;
+
+                case 0:
+                    break;
+
+                default:
+                    Console.displayMessage("Invalid option. Try again.");
+                    Console.pressEnterToContinue();
+            }
+        }
+    }
+
+    public void addTopping(Topping topping) {
+        toppings.add(topping);
+    }
 }
 

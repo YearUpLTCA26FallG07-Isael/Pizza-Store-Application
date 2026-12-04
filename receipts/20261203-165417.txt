@@ -1,0 +1,7 @@
+========== PIZZA RESTAURANT ==========
+Date: 12/03/2026 04:54:17 PM
+=======================================
+Medium Marinara Pasta            $10.50
+=======================================
+Total Price:                     $10.50
+Thank you for your order!

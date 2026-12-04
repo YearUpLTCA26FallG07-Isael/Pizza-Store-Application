@@ -1,0 +1,19 @@
+========== PIZZA RESTAURANT ==========
+Date: 12/03/2026 03:59:41 PM
+======================================
+12 Inch Pizza                    $12.00
+  Crust: Original Crust
+  Pepperoni                       $2.00
+  Extra Pepperoni                 $1.00
+  Goat Cheese                     $1.50
+  Mozzarella                      $1.50
+  Mushrooms                       $0.00
+  Onions                          $0.00
+  Marinara                        $0.00
+  Stuffed Crust: Yes
+Medium Coca-Cola - $2.50
+Garlic Knots: 4 x $1.50 = $6.00
+Small Vodka Sauce Pasta           $7.50
+======================================
+Total: $34.00
+Thank you for your order!

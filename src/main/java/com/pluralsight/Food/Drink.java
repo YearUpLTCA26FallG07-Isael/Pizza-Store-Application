@@ -4,6 +4,7 @@ import com.pluralsight.Util.Console;
 public class Drink extends Food {
 
     private String size;
+
     private String flavor;
 
     public boolean selectSize() {
@@ -77,8 +78,6 @@ public class Drink extends Food {
                     Console.displayMessage("Invalid option. Try again.\n");
             }
         }
-
-        Console.displayMessage("Selected flavor: " + flavor + "\n");
     }
 
     public double getPrice() {
@@ -101,13 +100,12 @@ public class Drink extends Food {
 
         return price;
     }
-    public String toString() {
-        return "Drink: " + flavor + "\n" +
-                "Size: " + size;
-    }
-    public String getReceiptDetails() {
 
-        return String.format("%s %s - $%.2f",
-                size, flavor, getPrice());
+    public String toString() {
+        return "Drink: " + flavor + "\n" + "Size: " + size;
+    }
+
+    public String getReceiptDetails() {
+        return Console.formatReceiptItem(size + " " + flavor, getPrice());
     }
 }

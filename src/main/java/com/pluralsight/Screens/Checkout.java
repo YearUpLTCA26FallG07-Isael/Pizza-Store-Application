@@ -15,8 +15,6 @@ public class Checkout {
 
         while (choice != 0 && choice != 1) {
 
-            Order.displayOrder();
-
             Console.displayCheckoutMenu();
 
             choice = Console.promptForInt("Enter your choice: ");
@@ -41,47 +39,53 @@ public class Checkout {
         if (createReceipt()) {
             Order.getItems().clear();
             Console.displayMessage("Order confirmed. Thank you!\n");
+            Console.pressEnterToContinue();
         }
     }
 
     public static void cancelOrder() {
         Order.getItems().clear();
         Console.displayMessage("Order was canceled.\n");
+        Console.pressEnterToContinue();
     }
 
     public static boolean createReceipt() {
 
         LocalDateTime now = LocalDateTime.now();
 
-        DateTimeFormatter formatter = DateTimeFormatter.ofPattern("yyyyMMdd-HHmmss-SSS");
-        DateTimeFormatter receiptFormatter = DateTimeFormatter.ofPattern("MM/dd/yyyy hh:mm:ss a");
+        DateTimeFormatter fileFormatter =
+                DateTimeFormatter.ofPattern("yyyyMMdd-HHmmss");
 
-        String fileName = "receipts/" + now.format(formatter) + ".txt";
+        DateTimeFormatter receiptFormatter =
+                DateTimeFormatter.ofPattern("MM/dd/yyyy hh:mm:ss a");
+
+        String fileName = "receipts/" + now.format(fileFormatter) + ".txt";
 
         File folder = new File("receipts");
-        folder.mkdirs(); //creates a folder
+        folder.mkdirs();
 
         try (BufferedWriter writer = new BufferedWriter(new FileWriter(fileName))) {
 
             writer.write("========== PIZZA RESTAURANT ==========\n");
             writer.write("Date: " + now.format(receiptFormatter) + "\n");
-            writer.write("======================================\n");
+            writer.write("=======================================\n");
 
             for (Food food : Order.getItems()) {
                 writer.write(food.getReceiptDetails());
                 writer.newLine();
             }
 
-            writer.write("======================================\n");
-            writer.write(String.format("Total: $%.2f\n", Order.getTotal()));
-            writer.write("Thank you for your order!\n");
-
-            Console.displayMessage("Receipt saved successfully.\n");
-            return true;
+            writer.write("=======================================\n");
+            writer.write(Console.formatReceiptItem("Total Price:", Order.getTotal()));
+            writer.newLine();
+            writer.write("Thank you for your order!");
 
         } catch (IOException e) {
             Console.displayMessage("Error creating receipt.\n");
             return false;
         }
+
+        Console.displayMessage("Receipt saved successfully.\n");
+        return true;
     }
 }
