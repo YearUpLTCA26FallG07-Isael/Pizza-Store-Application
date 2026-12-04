@@ -1,0 +1,8 @@
+========== PIZZA RESTAURANT ==========
+Date: 12/04/2026 01:14:03 AM
+=======================================
+Large Fanta                       $3.00
+Medium Pesto Pasta               $10.50
+=======================================
+Total Price:                     $13.50
+Thank you for your order!

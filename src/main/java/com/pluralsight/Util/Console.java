@@ -1,7 +1,5 @@
 package com.pluralsight.Util;
 import com.pluralsight.Screens.Order;
-import com.pluralsight.Toppings.Topping;
-import java.util.ArrayList;
 
 import java.util.Scanner;
 

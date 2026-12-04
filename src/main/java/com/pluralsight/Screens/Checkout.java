@@ -66,7 +66,7 @@ public class Checkout {
 
         try (BufferedWriter writer = new BufferedWriter(new FileWriter(fileName))) {
 
-            writer.write("========== PIZZA RESTAURANT ==========\n");
+            writer.write("========== SLICE OF BROOKLYN ==========\n");
             writer.write("Date: " + now.format(receiptFormatter) + "\n");
             writer.write("=======================================\n");
 

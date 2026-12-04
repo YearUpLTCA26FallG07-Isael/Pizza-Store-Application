@@ -1,0 +1,16 @@
+========== SLICE OF BROOKLYN ==========
+Date: 12/04/2026 01:17:41 AM
+=======================================
+12 Inch Pizza                    $12.00
+  Crust: Regular Crust
+  Bell Peppers                    $0.00
+  Spinach                         $0.00
+  Olives                          $0.00
+  Onions                          $0.00
+  Marinara                        $0.00
+  Mozzarella                      $1.50
+  Stuffed Crust: No
+Medium Lemonade                   $2.50
+=======================================
+Total Price:                     $16.00
+Thank you for your order!
